@@ -80,7 +80,10 @@ sends them over the WebSocket, and the dashboard plots them.
 How far each signal is checked:
 
 - Heart rate and RR intervals: standard Bluetooth service, no decoding
-  of our own.
+  of our own. The dashboard also shows SDNN over the last 60 RR
+  intervals (`RR_WINDOW_SIZE` in `backend/main.py`; it appears after 10
+  intervals) as a rough live HRV indicator. It uses raw RR intervals
+  with no artifact filtering, so it is not a clinical HRV measure.
 - Accelerometer: verified. Magnitude at rest reads about 9.8 m/s².
 - Temperature: verified. Reads about 33.8 °C on the chest; the other
   field order gives 0 K.
