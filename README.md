@@ -1,4 +1,4 @@
-# Movesense Live Dashboard
+# Movesense ECG, HRV and IMU Dashboard
 
 Streams ECG, IMU9 (accelerometer, gyroscope, magnetometer), heart rate and
 temperature from a Movesense MD sensor to a browser over Bluetooth Low
