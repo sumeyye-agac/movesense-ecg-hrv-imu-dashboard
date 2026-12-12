@@ -9,7 +9,7 @@ over GSP, the protocol they provide for clients that don't run it.
 A backend (bleak + FastAPI) talks to the sensor and forwards everything
 over a WebSocket. The frontend is one HTML file.
 
-[![tests](https://github.com/sumeyye-agac/movesense-ecg-hrv-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/sumeyye-agac/movesense-ecg-hrv-dashboard/actions/workflows/tests.yml)
+[![tests](https://github.com/sumeyye-agac/movesense-ecg-hrv-imu-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/sumeyye-agac/movesense-ecg-hrv-imu-dashboard/actions/workflows/tests.yml)
 
 <table>
   <tr>
